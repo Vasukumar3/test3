@@ -99,11 +99,14 @@
 # but whenever its need to generate a value it does so with the yeild keyword rather than return if body contain yield , the function  automatically becomes a generator function.
 # """
 
-def sample():
-    yield 1#pause or hold
-    yield 2#pause or hold
-    yield 3#pause or hold
-obj = sample()
-print(obj.__next__())
-print(obj.__next__())
-print(obj.__next__())
+# def sample():
+#     yield 1#pause or hold
+#     yield 2#pause or hold
+#     yield 3#pause or hold
+# obj = sample()
+# print(obj.__next__())
+# print(obj.__next__())
+# print(obj.__next__())
+
+
+# work in progress
